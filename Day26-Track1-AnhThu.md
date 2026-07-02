@@ -61,7 +61,7 @@
 
 ## Bước 2 — Investor Mapping Table
 
-| Investor / Quỹ | Loại investor | Sector & stage họ tập trung | Ticket size điển hình | Vì sao fit với idea của em? | Nguồn |
+| Investor / Quỹ | Loại investor | Sector & stage họ tập trung | Ticket size điển hình | Vì sao fit với idea của bạn? | Nguồn |
 |---|---|---|---|---|---|
 | **Ascend Vietnam Ventures (AVV)** | Seed VC (generalist, "Vietnam+" thesis) | Fintech, **EdTech**, future of work, enterprise SaaS; ưu tiên startup giữ HQ/engineering ở Việt Nam nhưng bán ra toàn cầu; hiện đang tìm AI-driven solutions/SaaS | US$500K–2M (cheque hiện tại, theo bài phỏng vấn 2025-2026) | Fit mạnh nhất trong 4 investor: đã từng đầu tư **ELSA** (AI-driven EdTech Việt Nam, sau này được quỹ AI của Google rót thêm) — đúng pattern "AI x Education từ Việt Nam bán ra toàn cầu" giống ClaimVerifier | avv.co; https://www.eu.vc/p/binh-tran-avv-ascend-vietnam-ventures; https://investinginwomen.asia/posts/ascend-vietnam-ventures-surpasses-us50m-target-investing-in-diverse-founders-building-global-startups-in-vietnam/ |
 | **Antler (SEA Fund II)** | Pre-seed/Seed accelerator-VC | Vertical AI giải quyết vấn đề thị trường local; đặc biệt hào hứng với semiconductor, AI-fintech, supply chain automation tại Việt Nam | $120K cho 12% (SAFE) + tới $600K follow-on qua Venture Launchpad | Fit trung bình: đúng giai đoạn (pre-seed/seed) và đúng quốc gia (đã giải ngân $2.2M/21 deal tại VN năm 2024), nhưng thesis công khai nghiêng về fintech/semiconductor/supply-chain hơn là research-tool — cần pitch rõ góc "vertical AI" của ClaimVerifier để fit thesis | https://content.antler.co/building-ai-in-vietnam; https://technode.global/2025/08/13/antler-doubles-down-on-ai-with-7-4m-in-early-stage-funding-across-sea/ |
